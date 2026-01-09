@@ -1,0 +1,102 @@
+### TRUST UZOIGWE   
+
+# 
+School portal and Admission letter
+
+## Table of Contents
+
+- [Technologies](#technologies)
+- [Installation](#installation)
+- [Description](#description)
+- [How to play](#play)
+- [Features](#features)
+- [License](#license)
+- [Contact](#contact)
+
+
+
+## Technologies
+* CSS
+* HTML
+* JAVASCRIPT
+* JQUARY
+
+```
+
+## Description
+
+ A WAEC result is the official report that shows a candidate’s performance in the West African Senior School Certificate Examination (WASSCE), conducted by the West African Examinations Council (WAEC). It provides detailed information about the student’s grades in each subject, along with personal and examination details. Here’s a clear breakdown of what a WAEC result typically includes:
+
+1. Personal Information
+
+Candidate’s Name: Full name of the student.
+
+Candidate’s Number: Unique WAEC number assigned to the candidate.
+
+Date of Birth: The candidate’s birthdate.
+
+School Name: Name of the school attended.
+
+Examination Year: The year the candidate took the exams.
+
+Examination Type: Usually “WASSCE for School Candidates” or “Private Candidates.”
+
+2. Subjects and Grades
+
+Subjects Taken: All the subjects the candidate registered for, like Mathematics, English, Biology, Chemistry, etc.
+
+Grades: Each subject has a grade based on performance. WAEC grades typically range as follows:
+
+Grade	Description
+A1	Excellent
+B2	Very Good
+B3	Good
+C4	Credit
+C5	Credit
+C6	Credit
+D7	Pass
+E8	Pass
+F9	Fail
+
+Sometimes optional subjects or practical scores are also included.
+
+3. Examination Information
+
+Examination Center: The school or location where the exam was written.
+
+Examination Session: Either May/June or November/December session.
+
+Signature & Stamp: WAEC’s official stamp or signature to authenticate the result.
+
+4. Special Notes
+
+WAEC results are often presented in a tabular format for clarity.
+
+Candidates can verify results online using their WAEC PIN and examination number.
+
+The WAEC result is used for university admission, employment, or further studies
+
+
+## Installation
+* Make the portal responsive for mobile devices
+* Add a login system for students and admin
+* Store student information using localStorage or a backend server
+* Add a dashboard to manage student
+* Add validation for each form field 
+
+## Known Bugs
+* put your web site problem here
+
+## License`
+
+This project is licensed under the MIT License - see the [LICENSE](facebook.com) file for details.
+
+## Contact
+
+```bash
+
+* Phone no : 08120874595
+
+     *   GMAIL    *
+```
+ trustuzoigwe3@gmail.com
