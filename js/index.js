@@ -8,7 +8,7 @@
             $("#start-btn").on("click", function () {
                 $("#start-screen").hide();
                 $("#quiz-form").show();
-                $(".question").hide();
+                $(".question").hide()
                 $("#q1").show()
             });
 
