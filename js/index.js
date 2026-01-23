@@ -9,7 +9,7 @@
                 $("#start-screen").hide();
                 $("#quiz-form").show();
                 $(".question").hide();
-                $("#q1").show();
+                $("#q1").show()
             });
 
             // Next button: hide current question, show next one
