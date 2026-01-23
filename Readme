@@ -1,7 +1,7 @@
 ### TRUST UZOIGWE   
 
 # 
-School portal and Admission letter
+Quiz App
 
 ## Table of Contents
 
@@ -25,57 +25,11 @@ School portal and Admission letter
 
 ## Description
 
- A WAEC result is the official report that shows a candidate’s performance in the West African Senior School Certificate Examination (WASSCE), conducted by the West African Examinations Council (WAEC). It provides detailed information about the student’s grades in each subject, along with personal and examination details. Here’s a clear breakdown of what a WAEC result typically includes:
+ A Quiz App is an interactive web application designed to test users’ knowledge through a series of questions. It presents multiple-choice questions one at a time, allowing users to select answers and receive immediate feedback. The app tracks progress, calculates scores, and displays results at the end of the quiz.
 
-1. Personal Information
+The quiz app is built using HTML for structure, CSS for styling, and JavaScript/jQuery for functionality. Questions are shown and hidden dynamically using buttons such as Next and Previous, creating a smooth and engaging user experience. The interface is simple, responsive, and easy to navigate on both desktop and mobile devices.
 
-Candidate’s Name: Full name of the student.
-
-Candidate’s Number: Unique WAEC number assigned to the candidate.
-
-Date of Birth: The candidate’s birthdate.
-
-School Name: Name of the school attended.
-
-Examination Year: The year the candidate took the exams.
-
-Examination Type: Usually “WASSCE for School Candidates” or “Private Candidates.”
-
-2. Subjects and Grades
-
-Subjects Taken: All the subjects the candidate registered for, like Mathematics, English, Biology, Chemistry, etc.
-
-Grades: Each subject has a grade based on performance. WAEC grades typically range as follows:
-
-Grade	Description
-A1	Excellent
-B2	Very Good
-B3	Good
-C4	Credit
-C5	Credit
-C6	Credit
-D7	Pass
-E8	Pass
-F9	Fail
-
-Sometimes optional subjects or practical scores are also included.
-
-3. Examination Information
-
-Examination Center: The school or location where the exam was written.
-
-Examination Session: Either May/June or November/December session.
-
-Signature & Stamp: WAEC’s official stamp or signature to authenticate the result.
-
-4. Special Notes
-
-WAEC results are often presented in a tabular format for clarity.
-
-Candidates can verify results online using their WAEC PIN and examination number.
-
-The WAEC result is used for university admission, employment, or further studies
-
+This application is commonly used for learning, practice tests, surveys, and entertainment, making it suitable for schools, training programs, and self-assessment purposes
 
 ## Installation
 * Make the portal responsive for mobile devices
